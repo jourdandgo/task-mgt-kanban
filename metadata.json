@@ -1,0 +1,6 @@
+{
+  "name": "Team Work Management Lite",
+  "description": "An upgraded visual workstation for business teams to plan, monitor, and unblock cross-functional tasks across views, projects, deadlines, and activity feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
